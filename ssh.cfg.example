@@ -1,0 +1,6 @@
+CONNECTION_TYPE=LAN
+HOST=192.168.1.50
+SSH_USER=nazwa_uzytkownika
+SSH_PORT=22
+SSH_PASSWORD=ZMIEN_TO_HASLO
+REMOTE_DIR=/home/nazwa_uzytkownika/katalog
