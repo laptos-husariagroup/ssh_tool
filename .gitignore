@@ -1,0 +1,11 @@
+# Dane połączenia i hasła
+ssh.cfg
+
+# Pliki tymczasowe edytorów
+*~
+*.swp
+*.swo
+
+# Systemowe śmieci
+.DS_Store
+Thumbs.db
