@@ -1,3 +1,4 @@
+![SSH Icon](icon.png)
 # SSH Tools
 
 Zestaw skryptów Bash do zdalnej obsługi komputera z Linuxem przez SSH.
