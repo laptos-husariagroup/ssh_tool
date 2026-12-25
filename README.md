@@ -57,4 +57,4 @@ Projekt jest udostępniany na licencji MIT. Szczegóły znajdują się w pliku `
 
 ## Kontakt
 - Strona: https://husariagroup.com/
-- GitHub: https://github.com/laptos-husariagroup/ssh_tool
+- GitHub: https://github.com/laptos-husariagroup/
